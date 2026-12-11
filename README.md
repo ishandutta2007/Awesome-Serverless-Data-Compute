@@ -40,6 +40,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 - [Star History](#star-history)
+- [Support](#support)
 
 ---
 
@@ -126,6 +127,19 @@ This list is curated for informational purposes only. Pricing, free tiers, and c
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Serverless-Data-Compute&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Serverless-Data-Compute&type=date&legend=top-left)
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Serverless-Data-Compute&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Serverless-Data-Compute&type=date&legend=top-left)
+
+---
+
+## Support ❤️
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to show your support
+- 🍴 **Forking** it for your own customizations
+- 📢 **Sharing** it with your network and colleagues
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to help maintain this project
+
+Your support keeps this list updated and comprehensive. Thank you! 🙏
 
 ---
 

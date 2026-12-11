@@ -14,20 +14,20 @@
     </linearGradient>
     
     <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#8b949e" />
-      <stop offset="100%" style="stop-color:#6e7681" />
+      <stop offset="0%" style="stop-color:#c9d1d9" />
+      <stop offset="100%" style="stop-color:#8b949e" />
     </linearGradient>
     
     <!-- Animated gradient for flowing effect -->
     <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6">
-        <animate attributeName="offset" values="-1;1;-1" dur="4s" repeatCount="indefinite" />
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.7">
+        <animate attributeName="stop-color" values="#58a6ff;#a371f7;#f78166;#58a6ff" dur="6s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6">
-        <animate attributeName="offset" values="-0.5;1.5;-0.5" dur="4s" repeatCount="indefinite" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.7">
+        <animate attributeName="stop-color" values="#a371f7;#f78166;#58a6ff;#a371f7" dur="6s" repeatCount="indefinite" />
       </stop>
-      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.6">
-        <animate attributeName="offset" values="0;2;0" dur="4s" repeatCount="indefinite" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.7">
+        <animate attributeName="stop-color" values="#f78166;#58a6ff;#a371f7;#f78166" dur="6s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
     
@@ -151,41 +151,41 @@
   </g>
   
   <!-- Serverless architecture diagram animation (pills/nodes flowing) -->
-  <g transform="translate(50, 200)">
+  <g transform="translate(80, 215)">
     <!-- Node 1: Function -->
     <g filter="url(#glow)">
-      <rect x="0" y="0" width="80" height="35" rx="17.5" fill="#1f6feb" opacity="0.9">
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="80" height="32" rx="16" fill="#1f6feb" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.65;0.9" dur="2.5s" repeatCount="indefinite" />
       </rect>
-      <text x="40" y="22" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Function</text>
-      <animateMotion path="M0,0 Q100,-30 200,0 Q300,30 400,0 Q500,-30 600,0 Q700,30 800,0" dur="15s" repeatCount="indefinite" rotate="auto"/>
+      <text x="40" y="20" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Function</text>
+      <animateMotion path="M0,0 Q120,-15 240,0 Q360,15 480,0 Q600,-15 720,0 Q840,15 940,0" dur="18s" repeatCount="indefinite" />
     </g>
     
     <!-- Node 2: Queue -->
     <g filter="url(#glow)">
-      <rect x="0" y="0" width="70" height="35" rx="17.5" fill="#a371f7" opacity="0.9">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="72" height="32" rx="16" fill="#a371f7" opacity="0.9">
+        <animate attributeName="opacity" values="0.65;0.9;0.65" dur="2.5s" repeatCount="indefinite" />
       </rect>
-      <text x="35" y="22" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Queue</text>
-      <animateMotion path="M50,0 Q150,-30 250,0 Q350,30 450,0 Q550,-30 650,0 Q750,30 850,0" dur="15s" repeatCount="indefinite" rotate="auto"/>
+      <text x="36" y="20" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Queue</text>
+      <animateMotion path="M0,0 Q120,-15 240,0 Q360,15 480,0 Q600,-15 720,0 Q840,15 940,0" dur="18s" begin="-4.5s" repeatCount="indefinite" />
     </g>
     
     <!-- Node 3: Database -->
     <g filter="url(#glow)">
-      <rect x="0" y="0" width="90" height="35" rx="17.5" fill="#238636" opacity="0.9">
-        <animate attributeName="opacity" values="0.9;0.6;0.9" dur="2s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="90" height="32" rx="16" fill="#238636" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.65;0.9" dur="2.5s" repeatCount="indefinite" />
       </rect>
-      <text x="45" y="22" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Database</text>
-      <animateMotion path="M100,0 Q200,-30 300,0 Q400,30 500,0 Q600,-30 700,0 Q800,30 900,0" dur="15s" repeatCount="indefinite" rotate="auto"/>
+      <text x="45" y="20" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Database</text>
+      <animateMotion path="M0,0 Q120,-15 240,0 Q360,15 480,0 Q600,-15 720,0 Q840,15 940,0" dur="18s" begin="-9s" repeatCount="indefinite" />
     </g>
     
     <!-- Node 4: Edge -->
     <g filter="url(#glow)">
-      <rect x="0" y="0" width="70" height="35" rx="17.5" fill="#f78166" opacity="0.9">
-        <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite" />
+      <rect x="0" y="0" width="72" height="32" rx="16" fill="#f78166" opacity="0.9">
+        <animate attributeName="opacity" values="0.65;0.9;0.65" dur="2.5s" repeatCount="indefinite" />
       </rect>
-      <text x="35" y="22" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Edge</text>
-      <animateMotion path="M150,0 Q250,-30 350,0 Q450,30 550,0 Q650,-30 750,0 Q850,30 950,0" dur="15s" repeatCount="indefinite" rotate="auto"/>
+      <text x="36" y="20" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Edge</text>
+      <animateMotion path="M0,0 Q120,-15 240,0 Q360,15 480,0 Q600,-15 720,0 Q840,15 940,0" dur="18s" begin="-13.5s" repeatCount="indefinite" />
     </g>
   </g>
   
@@ -202,7 +202,7 @@
   <text x="600" y="145" text-anchor="middle" 
         font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
         font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
-    Curated SaaS Platforms & Open-Source Projects for Scale-to-Zero Data Engines • FaaS • Edge • Lakehouse • GPU
+    Curated SaaS Platforms &amp; Open-Source Projects for Scale-to-Zero Data Engines • FaaS • Edge • Lakehouse • GPU
   </text>
   
   <!-- Bottom accent line with animation -->

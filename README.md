@@ -71,9 +71,9 @@ The **Serverless Data Compute** market is estimated at **$15–25B ARR (2024)** 
 
 ## Open-Source GitHub Projects 💻
 
-Sorted by GitHub stars (descending). Each badge links to the project's stargazers page.
+Sorted by GitHub_Stars (descending). Each badge links to the project's stargazers page.
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Apache Spark](https://github.com/apache/spark)** [![Stars](https://img.shields.io/github/stars/apache/spark?style=social)](https://github.com/apache/spark/stargazers) | 38,000+ | Elastic Kubernetes Spark execution paired with remote shuffle services (Celeborn) to enable ephemeral, disaggregated batch and streaming data compute. |
 | **[Ray](https://github.com/ray-project/ray)** [![Stars](https://img.shields.io/github/stars/ray-project/ray?style=social)](https://github.com/ray-project/ray/stargazers) | 32,000+ | Unified open-source distributed compute framework powering elastic Python data processing (Ray Data), distributed ML, and auto-scaling Kubernetes clusters (KubeRay). |
@@ -110,8 +110,8 @@ Sorted by GitHub stars (descending). Each badge links to the project's stargazer
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), and star count (for open-source).
-4. Keep tables sorted (SaaS by company size descending, open-source by stars descending).
+3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), and Stars_Count (for open-source).
+4. Keep tables sorted (SaaS by company size descending, open-source by GitHub_Stars descending).
 5. Open a PR!
 
 ---
